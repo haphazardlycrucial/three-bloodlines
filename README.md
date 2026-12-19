@@ -5,7 +5,7 @@ A dark fantasy anime short. Three elven archers (Vyra the dark elf, Sylva the wo
 ## Watch
 
 - Video file: `three_bloodlines_dark.mp4`
-- Length: 3 min 2 s, 1920x1080, 30 fps, with an original score
+- Length: 3 min 2 s, 1280x720 (mobile version), 30 fps, with an original score
 
 On a phone, open the raw file link to play it:
 
